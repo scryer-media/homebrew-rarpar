@@ -36,39 +36,39 @@ end
 class Rarpar < Formula
   desc "Smart RAR/PAR2 repair and extraction CLI"
   homepage "https://github.com/scryer-media/rarpar"
-  version "0.11.0"
+  version "0.11.1"
   license all_of: ["GPL-3.0-or-later", :cannot_represent]
 
   on_macos do
     on_arm do
-      url "https://github.com/scryer-media/rarpar/releases/download/rarpar-v0.11.0/rarpar-rarpar-v0.11.0-darwin-arm64.tar.gz"
-      sha256 "f02c17f3cbcc10f83bc884ff95fa513121828c838f2db0674b2c7eec32b1106a"
+      url "https://github.com/scryer-media/rarpar/releases/download/rarpar-v0.11.1/rarpar-rarpar-v0.11.1-darwin-arm64.tar.gz"
+      sha256 "5c3846efc4d8a3d0139710bd95cb072e27cddafe2d81dc936a4fdb4f84d37708"
     end
 
     on_intel do
-      url "https://github.com/scryer-media/rarpar/releases/download/rarpar-v0.11.0/rarpar-rarpar-v0.11.0-darwin-x86_64.tar.gz"
-      sha256 "c957d045b6a481bde2adced71eb3ba3e0fbc48a7ec45b859ce30a8076308faa8"
+      url "https://github.com/scryer-media/rarpar/releases/download/rarpar-v0.11.1/rarpar-rarpar-v0.11.1-darwin-x86_64.tar.gz"
+      sha256 "e601bd09a75fa01524e6c39db9be678fa768cfdebecb5a1c569a31abfbf3c604"
     end
   end
 
   on_linux do
     on_arm do
       if RarparReleaseSelection.glibc_supported?
-        url "https://github.com/scryer-media/rarpar/releases/download/rarpar-v0.11.0/rarpar-rarpar-v0.11.0-linux-arm64-gnu-direct.tar.gz"
-        sha256 "a905b3551bfa64cf8e71f5ccb0a0d1cbb5eb2a82e5fbde0bd720e5178c887aa0"
+        url "https://github.com/scryer-media/rarpar/releases/download/rarpar-v0.11.1/rarpar-rarpar-v0.11.1-linux-arm64-gnu-direct.tar.gz"
+        sha256 "3a1bc610fd48b9d9a20c9aafe6f3be6190b04a4894ac186b82202a060698582f"
       else
-        url "https://github.com/scryer-media/rarpar/releases/download/rarpar-v0.11.0/rarpar-rarpar-v0.11.0-linux-arm64-musl-direct.tar.gz"
-        sha256 "fe06694654e6061694418dc28d6bf7e10e3f9ea047b36d939e524062b37ac2b8"
+        url "https://github.com/scryer-media/rarpar/releases/download/rarpar-v0.11.1/rarpar-rarpar-v0.11.1-linux-arm64-musl-direct.tar.gz"
+        sha256 "a63a57bba843a2d0dee6f6fc57f8cf126a882fd82d7ee6f62ef59cf780759c1b"
       end
     end
 
     on_intel do
       if RarparReleaseSelection.glibc_supported?
-        url "https://github.com/scryer-media/rarpar/releases/download/rarpar-v0.11.0/rarpar-rarpar-v0.11.0-linux-x86_64-gnu-direct.tar.gz"
-        sha256 "8bebaace8c3f82b49c47b3cb5c7693ee8544e5b48b9e0ca0faf0fcfc50ef25d4"
+        url "https://github.com/scryer-media/rarpar/releases/download/rarpar-v0.11.1/rarpar-rarpar-v0.11.1-linux-x86_64-gnu-direct.tar.gz"
+        sha256 "74ad4b33e182b47ee007db5fef24f4da450cc1d4eb2b48281e3357dfb7633e70"
       else
-        url "https://github.com/scryer-media/rarpar/releases/download/rarpar-v0.11.0/rarpar-rarpar-v0.11.0-linux-x86_64-musl-direct.tar.gz"
-        sha256 "adca0d29ffe72bc806137056ef7c36d5ddca05d09cc1b4b44439a9a0620207dc"
+        url "https://github.com/scryer-media/rarpar/releases/download/rarpar-v0.11.1/rarpar-rarpar-v0.11.1-linux-x86_64-musl-direct.tar.gz"
+        sha256 "490302bcadae73bd7482029e42bf6aa5daf8e3dabf771d8bdd1a1823d8fda6e5"
       end
     end
   end
